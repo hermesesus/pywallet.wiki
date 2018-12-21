@@ -52,7 +52,7 @@ cd ~/pywallet
 
 chmod +x pywallet.py
 
-chmod 777 wallet.dat
+sudo chmod 777 wallet.dat
 ```
 
 ### 8) Enter this command to run pywallet (replace PASSPHRASE by your wallet's password):
