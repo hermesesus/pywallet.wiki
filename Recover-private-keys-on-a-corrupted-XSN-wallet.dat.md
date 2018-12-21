@@ -1,7 +1,7 @@
 # Recover private keys on a corrupted XSN wallet.dat
 
 
-> ### **Use only as a last resort, if all recovery attempts by XSNCore wallet repair tools have failed.**
+> ### **Use only as a last resort, if all recovery attempts with XSNCore wallet repair tools have failed.**
 
 We will be using pywallet (https://github.com/jackjack-jj/pywallet) with some code edits so it works on new wallet.dat files.
 
