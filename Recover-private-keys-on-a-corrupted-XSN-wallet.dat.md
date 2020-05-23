@@ -5,7 +5,7 @@
 
 We will be using pywallet (https://github.com/jackjack-jj/pywallet) with some code edits so it works on new wallet.dat files.
 
-Tested on Ubuntu 18.04.1 and 18.10.
+Tested on Ubuntu 18.04 LTS.
 
 ### 1) Open a terminal: CTRL + ALT + T 
 
@@ -61,3 +61,8 @@ sudo chmod 777 wallet.dat
 ```
 
 ### 9) Open the "walletdump.txt" file with the text editor, you will find a list of your wallet addresses ("addr") and private keys ("sec").
+
+### 10) Extract the private keys from "walletdump.txt":
+```
+cat walletdump.txt | grep "\"sec\":*" | sed 's/.*: \"//g' | sed 's/\",.*$//g' > privatekeys.txt
+```
